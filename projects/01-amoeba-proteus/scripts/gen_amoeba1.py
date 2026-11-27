@@ -79,8 +79,8 @@ mat_mito = cs.material_mitochondrion("Mitochondrion")
 mat_mito_mem = cs.material_cell_wall("MitochondrionMembrane", tint=(1.0, 0.72, 0.5, 1),
                                      ior=1.4, roughness=0.12, rim=1.2)
 mat_cv = cs.material_water_vacuole("ContractileVacuole", tint=(0.62, 0.88, 1.0), rim=3.0)
-mat_fv = cs.material_cell_gel("FoodVacuole", tint=(1.0, 0.66, 0.25), density=0.14,
-                              noise_scale=6.0, emission=0.45)
+mat_fv = cs.material_cell_gel("FoodVacuole", tint=(1.0, 0.62, 0.18), density=0.09,
+                              noise_scale=6.0, emission=1.60)
 mat_bacteria = cs.material_bacteria("Bacteria")
 mat_crystal = cs.material_crystal("Crystal")
 mat_lipid = cs.material_lipid("LipidDroplet")

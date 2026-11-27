@@ -1,0 +1,24 @@
+Reference used for the rebuild
+==============================
+
+The scene follows a light-microscopy photo of a living Amoeba proteus lying on a
+slide, plus a labelled textbook diagram. The features taken from the references:
+
+  photo
+    - flat, spread-out body with broad, irregular lobopodia
+      (long finger-like pseudopodia, rounded tips)
+    - pale slate-grey / blue-green granular cytoplasm
+    - clear hyaline band along the edge of the cell
+    - dark blue-grey lens-shaped nucleus, roughly central
+    - green-olive food vacuoles scattered through the endoplasm, each containing
+      partly digested algae
+    - one large clear contractile vacuole with thin radiating canals
+    - light grey slide background, soft contact shadow, shallow depth of field
+
+  diagram
+    - nucleus, ectoplasm/endoplasm distinction, food vacuoles,
+      contractile vacuole, pseudopodia and the cell membrane are all labelled,
+      which fixed the relative sizes of the organelles in the model.
+
+The Blender scene is fully procedural (no image textures), so the renders are
+not copies of the references - only the morphology and colour scheme follow them.
