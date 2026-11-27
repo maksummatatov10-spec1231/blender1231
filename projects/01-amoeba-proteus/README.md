@@ -8,10 +8,11 @@
 
 | Файл | Что это |
 |---|---|
-| `amoeba_proteus.blend` | готовая сцена (геометрия, материалы, свет, 5 камер) |
+| `amoeba_proteus.blend` | готовая сцена (геометрия, материалы, свет, 5 камер), 3 МБ |
 | `renders/amoeba2_hero.png` | главный кадр — общий вид клетки |
 | `renders/amoeba2_hero_post.png` | он же после пост-обработки (bloom, виньетка, грейд) |
 | `renders/amoeba2_top.png` | вид почти сверху, как в окуляр |
+| `docs/source-reference.txt` | что именно взято из референсных фото/схем |
 | `renders/amoeba2_nucleus.png` | крупный план ядра |
 | `addon/cell_shaders/` | аддон Cell Shaders — все материалы проекта |
 | `scripts/gen_amoeba2.py` | генератор сцены (актуальная версия) |
